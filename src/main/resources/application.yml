@@ -18,5 +18,5 @@ spring:
       enabled: always
 assessment:
   mdsl:
-    jwtSecret: MdslYItGHoldInGSecuritySecretKey
+    jwtSecret: ${JWT_SECRET}
     jwtExpirationMs: 999999999
